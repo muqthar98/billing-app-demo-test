@@ -1,0 +1,206 @@
+[
+  {
+    "id": "po-1",
+    "poNumber": "LPO-2024-001",
+    "supplierId": "sup-1",
+    "supplierName": "National Hardware Trading",
+    "date": "2024-11-25",
+    "expectedDelivery": "2024-12-05",
+    "items": [
+      {
+        "id": "poi-1",
+        "productId": "prod-1",
+        "productName": "Stainless Steel Screws M8",
+        "quantity": 50,
+        "unit": "KG",
+        "unitPrice": 45,
+        "vatRate": 5,
+        "vatAmount": 112.5,
+        "total": 2250
+      },
+      {
+        "id": "poi-2",
+        "productId": "prod-2",
+        "productName": "Galvanized Bolts M10",
+        "quantity": 40,
+        "unit": "KG",
+        "unitPrice": 38,
+        "vatRate": 5,
+        "vatAmount": 76,
+        "total": 1520
+      }
+    ],
+    "subtotal": 3770,
+    "totalVat": 188.5,
+    "grandTotal": 3958.5,
+    "status": "received",
+    "notes": "Regular monthly order"
+  },
+  {
+    "id": "po-2",
+    "poNumber": "LPO-2024-002",
+    "supplierId": "sup-2",
+    "supplierName": "Al Jazeera Steel Trading",
+    "date": "2024-12-01",
+    "expectedDelivery": "2024-12-15",
+    "items": [
+      {
+        "id": "poi-3",
+        "productId": "prod-3",
+        "productName": "Steel Flat Bar 50x6mm",
+        "quantity": 100,
+        "unit": "MTR",
+        "unitPrice": 22,
+        "vatRate": 5,
+        "vatAmount": 110,
+        "total": 2200
+      }
+    ],
+    "subtotal": 2200,
+    "totalVat": 110,
+    "grandTotal": 2310,
+    "status": "sent",
+    "notes": "Urgent steel requirement"
+  },
+  {
+    "id": "po-3",
+    "poNumber": "LPO-2024-003",
+    "supplierId": "sup-3",
+    "supplierName": "Gulf Fasteners LLC",
+    "date": "2024-12-10",
+    "expectedDelivery": "2024-12-20",
+    "items": [
+      {
+        "id": "poi-4",
+        "productId": "prod-4",
+        "productName": "Welding Electrode E6013",
+        "quantity": 25,
+        "unit": "PKT",
+        "unitPrice": 35,
+        "vatRate": 5,
+        "vatAmount": 43.75,
+        "total": 875
+      }
+    ],
+    "subtotal": 875,
+    "totalVat": 43.75,
+    "grandTotal": 918.75,
+    "status": "draft",
+    "notes": "Pending approval"
+  },
+  {
+    "id": "po-1773964030279",
+    "poNumber": "LPO-2026-004",
+    "supplierId": "sup-1",
+    "supplierName": "National Hardware Trading",
+    "date": "2026-03-19",
+    "expectedDelivery": "2026-03-21",
+    "items": [
+      {
+        "id": "poi-1773964022970",
+        "productId": "prod-3",
+        "productName": "Steel Flat Bar 50x6mm",
+        "quantity": 1,
+        "unit": "MTR",
+        "unitPrice": 22,
+        "vatRate": 5,
+        "vatAmount": 1.1,
+        "total": 22
+      }
+    ],
+    "subtotal": 22,
+    "totalVat": 1.1,
+    "grandTotal": 23.1,
+    "status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "po-1773965187711",
+    "poNumber": "LPO-2026-004",
+    "supplierId": "sup-2",
+    "supplierName": "Al Jazeera Steel Trading",
+    "date": "2026-03-20",
+    "expectedDelivery": "2026-03-26",
+    "items": [
+      {
+        "id": "poi-1773965182858",
+        "productId": "prod-3",
+        "productName": "Steel Flat Bar 50x6mm",
+        "quantity": 1,
+        "unit": "MTR",
+        "unitPrice": 22,
+        "vatRate": 5,
+        "vatAmount": 1.1,
+        "total": 22
+      }
+    ],
+    "subtotal": 22,
+    "totalVat": 1.1,
+    "grandTotal": 23.1,
+    "status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "po-1774004663877",
+    "poNumber": "LPO-2026-006",
+    "supplierId": "sup-3",
+    "supplierName": "Gulf Fasteners LLC",
+    "date": "2026-03-20",
+    "expectedDelivery": "2026-03-27",
+    "items": [
+      {
+        "id": "poi-1774004654604",
+        "productId": "prod-6",
+        "productName": "PVC Pipe 25mm",
+        "quantity": 1,
+        "unit": "PCS",
+        "unitPrice": 12,
+        "vatRate": 5,
+        "vatAmount": 0.6,
+        "total": 12
+      },
+      {
+        "id": "poi-1774004658968",
+        "productId": "prod-8",
+        "productName": "Safety Helmet",
+        "quantity": 1,
+        "unit": "PCS",
+        "unitPrice": 18,
+        "vatRate": 5,
+        "vatAmount": 0.9,
+        "total": 18
+      }
+    ],
+    "subtotal": 30,
+    "totalVat": 1.5,
+    "grandTotal": 31.5,
+    "status": "draft",
+    "notes": ""
+  },
+  {
+    "id": "po-1774004735657",
+    "poNumber": "LPO-2026-007",
+    "supplierId": "sup-1",
+    "supplierName": "National Hardware Trading",
+    "date": "2026-03-20",
+    "expectedDelivery": "2026-03-21",
+    "items": [
+      {
+        "id": "poi-1774004729711",
+        "productId": "prod-8",
+        "productName": "Safety Helmet",
+        "quantity": 1,
+        "unit": "PCS",
+        "unitPrice": 18,
+        "vatRate": 5,
+        "vatAmount": 0.9,
+        "total": 18
+      }
+    ],
+    "subtotal": 18,
+    "totalVat": 0.9,
+    "grandTotal": 18.9,
+    "status": "draft",
+    "notes": ""
+  }
+]

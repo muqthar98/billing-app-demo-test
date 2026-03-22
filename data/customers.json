@@ -1,0 +1,67 @@
+[
+  {
+    "id": "cust-1",
+    "name": "Al Futtaim Engineering",
+    "trn": "100987654321001",
+    "address": "P.O. Box 152, Dubai Festival City",
+    "city": "Dubai",
+    "country": "UAE",
+    "phone": "+971 4 222 3344",
+    "email": "procurement@alfuttaim.ae",
+    "contactPerson": "Ahmed Al Maktoum",
+    "type": "local",
+    "priceAdjustment": 0
+  },
+  {
+    "id": "cust-2",
+    "name": "Emirates Steel Industries",
+    "trn": "100567891234002",
+    "address": "Industrial City of Abu Dhabi",
+    "city": "Abu Dhabi",
+    "country": "UAE",
+    "phone": "+971 2 555 6677",
+    "email": "orders@emiratessteel.ae",
+    "contactPerson": "Khalid Ibrahim",
+    "type": "local",
+    "priceAdjustment": 0
+  },
+  {
+    "id": "cust-3",
+    "name": "Skyline Construction Co.",
+    "trn": "100345678901003",
+    "address": "Business Bay, Tower B, Floor 12",
+    "city": "Dubai",
+    "country": "UAE",
+    "phone": "+971 4 888 9900",
+    "email": "supply@skylineconstruction.ae",
+    "contactPerson": "Mohammed Rashid",
+    "type": "local",
+    "priceAdjustment": 0
+  },
+  {
+    "id": "cust-5",
+    "name": "Meridian Contractors GMBH",
+    "trn": "DE-298765432",
+    "address": "Hauptstrasse 45",
+    "city": "Frankfurt",
+    "country": "Germany",
+    "phone": "+49 69 123 456",
+    "email": "einkauf@meridian.de",
+    "contactPerson": "Hans Mueller",
+    "type": "foreigner",
+    "priceAdjustment": 15
+  },
+  {
+    "id": "cust-1774004009183",
+    "name": "Al Faam",
+    "trn": "100987654325001",
+    "address": "23,red street",
+    "city": "Sharjah",
+    "country": "UAE",
+    "phone": "98334938106",
+    "email": "jubba@alfaam.ae",
+    "contactPerson": "Jubba",
+    "type": "local",
+    "priceAdjustment": 0
+  }
+]

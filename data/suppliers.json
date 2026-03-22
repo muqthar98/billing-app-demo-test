@@ -1,0 +1,35 @@
+[
+  {
+    "id": "sup-1",
+    "name": "National Hardware Trading",
+    "trn": "100111222333001",
+    "address": "Deira, Al Muteena Street",
+    "city": "Dubai",
+    "country": "UAE",
+    "phone": "+971 4 333 4455",
+    "email": "sales@nationalhardware.ae",
+    "contactPerson": "Ravi Kumar"
+  },
+  {
+    "id": "sup-2",
+    "name": "Al Jazeera Steel Trading",
+    "trn": "100444555666002",
+    "address": "Mussafah Industrial Area",
+    "city": "Abu Dhabi",
+    "country": "UAE",
+    "phone": "+971 2 444 5566",
+    "email": "orders@aljazerasteel.ae",
+    "contactPerson": "Salim Al Dosari"
+  },
+  {
+    "id": "sup-3",
+    "name": "Gulf Fasteners LLC",
+    "trn": "100777888999003",
+    "address": "Jebel Ali Free Zone",
+    "city": "Dubai",
+    "country": "UAE",
+    "phone": "+971 4 666 7788",
+    "email": "supply@gulffasteners.ae",
+    "contactPerson": "Prasad Menon"
+  }
+]
